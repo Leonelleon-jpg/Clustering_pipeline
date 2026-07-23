@@ -1,0 +1,15 @@
+# Reproducible dependency set for the clustering workflow
+# Verified working in this environment on Python 3.13.
+# Install with:
+#   .\.env_clustering\Scripts\python -m pip install -r requirements.txt
+
+numpy==2.4.2
+scipy==1.18.0
+scikit-learn==1.9.0
+scikit-learn-extra==0.3.0
+pandas==3.0.3
+matplotlib==3.11.0
+umap-learn==0.5.12
+numba==0.65.1
+scikit-fuzzy==0.5.0
+kneed==0.8.6
