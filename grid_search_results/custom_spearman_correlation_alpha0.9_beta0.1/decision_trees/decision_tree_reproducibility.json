@@ -1,0 +1,22 @@
+{
+  "config_name": "custom_spearman_correlation_alpha0.9_beta0.1",
+  "master_seed": 42,
+  "run_count": 10,
+  "evaluated_ranks": [
+    1,
+    2,
+    3
+  ],
+  "algorithms": [
+    "AGGLOMERATIVE",
+    "BIRCH",
+    "DBSCAN",
+    "FCM",
+    "GMM",
+    "HDBSCAN",
+    "KMEANS",
+    "KMEDOIDS",
+    "OPTICS",
+    "SPECTRAL"
+  ]
+}

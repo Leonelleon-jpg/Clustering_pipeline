@@ -1,0 +1,21 @@
+{
+  "master_seed": 2804263490,
+  "run_count": 10,
+  "evaluated_ranks": [
+    1,
+    2,
+    3
+  ],
+  "algorithms": [
+    "AGGLOMERATIVE",
+    "BIRCH",
+    "DBSCAN",
+    "FCM",
+    "GMM",
+    "HDBSCAN",
+    "KMEANS",
+    "KMEDOIDS",
+    "OPTICS",
+    "SPECTRAL"
+  ]
+}

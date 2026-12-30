@@ -1,0 +1,2 @@
+,data_type,k,min_samples,min_cluster,silhouette,silhouette_space,davies_bouldin,entropy_balance,min_cluster_pct,noise_percentage,cluster_sizes,cluster_sizes_str
+52,umap,2,5,20,0.12569572505873267,0.8576383590698242,0.20689065115350366,0.999203188733107,48.338368580060425,0.0,[160 171],[160 171]

@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 from scipy.io import loadmat
 from scipy.spatial.distance import pdist, squareform
-from sklearn.preprocessing import MinMaxScaler
+
 
 data = loadmat('DatosClustering_Norma2_oldModels.mat')
 rxns_names = data['TodasLasReacciones'][:, 0]
@@ -71,4 +71,3 @@ def distance_subjects(data, alpha=0.5, beta=0.5):
     return distance_jaccard, distance_rmse, distance_matrix
 
 distance_jaccard, distance_rmse, distance_total = distance_subjects(data=preprocess_data)
-

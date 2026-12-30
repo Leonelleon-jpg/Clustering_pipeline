@@ -1,0 +1,15 @@
+{
+  "config_name": "custom_spearman_correlation_alpha0.1_beta0.9",
+  "distance_metric": "custom",
+  "custom_flux_distance": "spearman_correlation",
+  "alpha_flux": 0.1,
+  "beta_struct": 0.9,
+  "components": 50,
+  "k_range": [
+    2,
+    10
+  ],
+  "seed": 42,
+  "elapsed_seconds": 553.12,
+  "completed": true
+}

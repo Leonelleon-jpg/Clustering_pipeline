@@ -1,0 +1,15 @@
+{
+  "config_name": "custom_cosine_alpha0.7_beta0.3",
+  "distance_metric": "custom",
+  "custom_flux_distance": "cosine",
+  "alpha_flux": 0.7,
+  "beta_struct": 0.3,
+  "components": 50,
+  "k_range": [
+    2,
+    10
+  ],
+  "seed": 42,
+  "elapsed_seconds": 499.79,
+  "completed": true
+}

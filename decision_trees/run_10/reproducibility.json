@@ -1,0 +1,18 @@
+{
+  "master_seed": 2804263490,
+  "run": 10,
+  "run_seed": 2907270057,
+  "algorithm_seeds": {
+    "AGGLOMERATIVE": 1647912682,
+    "BIRCH": 1565946446,
+    "DBSCAN": 1768738326,
+    "FCM": 268913682,
+    "GMM": 2224425270,
+    "HDBSCAN": 2770016300,
+    "KMEANS": 1229503542,
+    "KMEDOIDS": 1203144746,
+    "OPTICS": 2345853968,
+    "SPECTRAL": 1745438109
+  },
+  "random_state_used_within_each_algorithm": "algorithm_seed is used for the decision tree, external CV and internal CV"
+}

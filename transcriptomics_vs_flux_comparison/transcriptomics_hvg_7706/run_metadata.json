@@ -1,0 +1,13 @@
+{
+  "name": "Transcriptomics_HVG_7706",
+  "n_samples": 331,
+  "n_features": 7706,
+  "components": 50,
+  "k_range": [
+    2,
+    10
+  ],
+  "seed": 42,
+  "elapsed_seconds": 53.66,
+  "completed": true
+}

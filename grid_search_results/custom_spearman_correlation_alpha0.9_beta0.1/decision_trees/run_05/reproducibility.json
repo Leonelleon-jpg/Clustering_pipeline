@@ -1,0 +1,19 @@
+{
+  "config_name": "custom_spearman_correlation_alpha0.9_beta0.1",
+  "master_seed": 42,
+  "run": 5,
+  "run_seed": 1181241944,
+  "algorithm_seeds": {
+    "AGGLOMERATIVE": 3610249304,
+    "BIRCH": 3793177068,
+    "DBSCAN": 3118804777,
+    "FCM": 686320972,
+    "GMM": 1187515582,
+    "HDBSCAN": 1219471958,
+    "KMEANS": 2938497712,
+    "KMEDOIDS": 2603948864,
+    "OPTICS": 137827917,
+    "SPECTRAL": 784759210
+  },
+  "random_state_used_within_each_algorithm": "algorithm_seed is used for the decision tree, external CV and internal CV"
+}
